@@ -1,26 +1,37 @@
 {
   "name": "xiaohongshu-publisher-cli",
   "title": "小红书发布器 CLI",
-  "description": "一站式小红书内容创作与发布工具，整合文案生成、封面设计、智能配图功能",
+  "description": "一站式小红书内容创作与发布工具。整合文案生成、封面设计、智能配图功能，支持自动发布到小红书。",
   "version": "1.0.0",
+  "author": "yukaixin",
+  "license": "MIT",
   "triggers": [
     "发布小红书",
     "小红书发布",
-    "生成小红书文案",
-    "小红书封面",
+    "xiaohongshu publisher",
     "发布到小红书",
-    "写小红书",
-    "小红书内容创作"
+    "小红书文案生成",
+    "小红书封面生成"
   ],
   "keywords": [
     "xiaohongshu",
-    "小红书",
-    "社交媒体",
-    "内容创作",
-    "文案生成",
-    "封面设计",
-    "自动发布"
+    "rednote",
+    "social-media",
+    "content-creation",
+    "publisher",
+    "cli"
   ],
-  "author": "yukaixin",
-  "license": "MIT"
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx scripts/handler.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
 }
