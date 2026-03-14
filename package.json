@@ -1,0 +1,26 @@
+{
+  "name": "xiaohongshu-publisher-cli",
+  "title": "小红书发布器 CLI",
+  "description": "一站式小红书内容创作与发布工具，整合文案生成、封面设计、智能配图功能",
+  "version": "1.0.0",
+  "triggers": [
+    "发布小红书",
+    "小红书发布",
+    "生成小红书文案",
+    "小红书封面",
+    "发布到小红书",
+    "写小红书",
+    "小红书内容创作"
+  ],
+  "keywords": [
+    "xiaohongshu",
+    "小红书",
+    "社交媒体",
+    "内容创作",
+    "文案生成",
+    "封面设计",
+    "自动发布"
+  ],
+  "author": "yukaixin",
+  "license": "MIT"
+}
